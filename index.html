@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToolNest - Free Online Tools</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; background:#f4f6f8;}
+    header {background:#111827; color:white; padding:20px; text-align:center;}
+    nav {background:#1f2937; padding:10px; text-align:center;}
+    nav a {color:white; margin:0 15px; text-decoration:none; font-weight:bold;}
+    .container {max-width:900px; margin:auto; padding:20px;}
+    .card {background:white; padding:20px; border-radius:12px; margin-top:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1);}    
+    button {padding:10px 18px; border:none; background:#2563eb; color:white; border-radius:8px; cursor:pointer;}
+    input {padding:10px; width:70%; border-radius:8px; border:1px solid #ccc;}
+    footer {text-align:center; padding:20px; margin-top:30px; color:#555;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ToolNest 🧰</h1>
+    <p>Free Online Tools for Everyone</p>
+  </header>  <nav>
+    <a href="#home">Home</a>
+    <a href="#username">Username Generator</a>
+  </nav>  <div class="container">
+    <section id="home" class="card">
+      <h2>Welcome to ToolNest</h2>
+      <p>ToolNest gives you free tools to make life easier. Generate usernames, bios, captions and more — all free.</p>
+    </section><section id="username" class="card">
+  <h2>Username Generator</h2>
+  <p>Click the button to generate cool usernames.</p>
+  <input id="usernameOutput" placeholder="Your username will appear here" readonly>
+  <br><br>
+  <button onclick="generateUsername()">Generate Username</button>
+</section>
+
+  </div>  <footer>
+    <p>© 2026 ToolNest</p>
+  </footer><script>
+const words1 = ["Cool","Dark","Epic","Crazy","Smart","Silent","Lucky","Rapid","Cyber","Shadow"];
+const words2 = ["Tiger","Ninja","Wizard","Falcon","Gamer","Lion","Ghost","Hacker","Rider","Storm"];
+
+function generateUsername(){
+  const w1 = words1[Math.floor(Math.random()*words1.length)];
+  const w2 = words2[Math.floor(Math.random()*words2.length)];
+  const number = Math.floor(Math.random()*1000);
+  document.getElementById('usernameOutput').value = w1 + w2 + number;
+}
+</script></body>
+</html>
